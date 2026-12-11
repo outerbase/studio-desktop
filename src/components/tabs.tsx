@@ -49,7 +49,7 @@ export function Tab({ tabs, selected, onChange }: TabProps) {
             {theme === "dark" ? <Sun /> : <MoonStar />}
           </Button>
           <img
-            src={`https://www.outerbase.com/downloads/brand/outerbase_${logo}.svg`}
+            src={`https://outerbase.com/downloads/brand/outerbase_${logo}.svg`}
             className="h-4"
           />
         </div>
